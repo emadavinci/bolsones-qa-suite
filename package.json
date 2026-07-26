@@ -1,0 +1,24 @@
+{
+  "name": "bolsones-qa-suite",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Suite de tests E2E con Playwright para Corazones Salesianos — Gestión de Bolsones (roles admin, voluntario y familia)",
+  "scripts": {
+    "test": "playwright test",
+    "test:ui": "playwright test --ui",
+    "test:public": "playwright test --project=public",
+    "test:auth": "playwright test --project=auth-flows",
+    "test:admin": "playwright test --project=admin",
+    "test:voluntario": "playwright test --project=voluntario",
+    "test:familia": "playwright test --project=familia",
+    "test:headed": "playwright test --headed",
+    "report": "playwright show-report",
+    "install:browsers": "playwright install --with-deps chromium"
+  },
+  "devDependencies": {
+    "@playwright/test": "^1.49.0",
+    "@types/node": "^20.14.0",
+    "dotenv": "^16.4.5",
+    "typescript": "^5.5.0"
+  }
+}
